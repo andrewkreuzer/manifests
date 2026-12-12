@@ -92,8 +92,6 @@ spec:
             extra:
               - name: alloy-wal
                 mountPath: /var/lib/alloy
-              - name: release-info
-                mountPath: /etc/release-info
         controller:
           replicas: 3
           enableStatefulSetAutoDeletePVC: true
