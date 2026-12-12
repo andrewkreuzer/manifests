@@ -83,7 +83,8 @@ spec:
           enabled: true
 
     collectors:
-      alloy-singleton: {}
+      alloy-singleton:
+        presets: [singleton]
       alloy-metrics:
         presets: [clustered, statefulset]
         alloy:
