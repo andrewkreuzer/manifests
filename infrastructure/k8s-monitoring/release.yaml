@@ -179,7 +179,7 @@ spec:
         deploy: true
 
     integrations:
-      collector: alloy-singleton
+      collector: alloy-metrics
       alloy:
         instances:
           - name: alloy
